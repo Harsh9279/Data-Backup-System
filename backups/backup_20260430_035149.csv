@@ -1,0 +1,4 @@
+Key,Value,Type
+size_mb,245.5,Double
+users,100,Integer
+last_backup,2026-04-30,String
